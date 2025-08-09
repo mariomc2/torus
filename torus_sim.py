@@ -312,13 +312,11 @@ def section_side_bar():
             )
             st.number_input(
                 "Investable Amount",
-                value=st.session_state.investment_amount,
                 min_value=1.0e-12,
                 key="investment_amount",
             )
             st.number_input(
                 "investment_length",
-                value=88,
                 min_value=1,
                 max_value=PROJECT_MAX_DAYS,
                 format="%d",
@@ -328,7 +326,6 @@ def section_side_bar():
             st.date_input(
                 "Investment Starting",
                 min_value=PROJECT_DATE_START,
-                value=st.session_state.investment_date_start,
                 key="investment_date_start",
             )
 
@@ -336,7 +333,6 @@ def section_side_bar():
         with st.expander("Market Data", expanded=True):
             st.number_input(
                 "ETH/USD",
-                value=st.session_state.eth_usd,
                 min_value=0.0,
                 format="%.2f",
                 step=1e-2,
@@ -344,7 +340,6 @@ def section_side_bar():
             )
             st.number_input(
                 "Titanx/ETH",
-                value=st.session_state.titanx_eth,
                 min_value=0.0,
                 format="%.13f",
                 step=1e-13,
@@ -352,7 +347,6 @@ def section_side_bar():
             )
             st.number_input(
                 "Torus/Titanx",
-                value=st.session_state.torus_titanx,
                 min_value=0.0,
                 format="%.0f",
                 step=1e0,
@@ -364,7 +358,6 @@ def section_side_bar():
         with st.expander("% Market Changes at End Date", expanded=True):
             st.number_input(
                 "ETH/USD",
-                value=st.session_state.change_eth_usd,
                 min_value=-1.0,
                 format="%.4f",
                 step=1e-4,
@@ -372,7 +365,6 @@ def section_side_bar():
             )
             st.number_input(
                 "Titanx/ETH",
-                value=st.session_state.change_titanx_eth,
                 min_value=-1.0,
                 format="%.4f",
                 step=1e-4,
@@ -380,7 +372,6 @@ def section_side_bar():
             )
             st.number_input(
                 "Torus/Titanx",
-                value=st.session_state.change_torus_titanx,
                 min_value=-1.0,
                 format="%.4f",
                 step=1e-4,
@@ -390,7 +381,6 @@ def section_side_bar():
         with st.expander("Torus Status", expanded=True):
             st.number_input(
                 "Total Shares",
-                value=st.session_state.total_shares,
                 min_value=0.0,
                 format="%.0f",
                 step=1.0,
@@ -399,7 +389,6 @@ def section_side_bar():
 
             st.number_input(
                 "Total Shares Daily Growth",
-                value=st.session_state.total_shares_growth,
                 format="%.3f",
                 step=0.001,
                 key="total_shares_growth",
